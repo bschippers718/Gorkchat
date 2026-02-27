@@ -1,0 +1,432 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B10FCF2A5BD16EC0B1B39B1 /* GrokAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5655EE605FF0E1A465901484 /* GrokAPIService.swift */; };
+		1E98E3A423AC54CC21D8FF3A /* Conversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73C0F0E437E2D7C5F5B2DD67 /* Conversation.swift */; };
+		2D17E5ACF7BAC0052E88E319 /* InputBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BACE54D94DCA1DD89206E2F /* InputBar.swift */; };
+		3F19017DF5710B4250E7889C /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CDB6E0F39D159D238B2281A /* ChatView.swift */; };
+		44DEC947CF3737EA69DCC6F0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B4325A522328D01CB3B54848 /* Assets.xcassets */; };
+		5170318E71832E05AEB72356 /* ConversationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071401EBA05D17C528DCE087 /* ConversationStore.swift */; };
+		57E6BFA27EA6192F325E6B90 /* VoiceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EFE35199C3FFC4D1B23A4A6 /* VoiceManager.swift */; };
+		60D87E865B1BAF436725A9F4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60DBEA1BBE906F478419A58B /* AppDelegate.swift */; };
+		6B540A75DE7F887BE0FBCBFE /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02C7F86E4170B77259868B3B /* OnboardingView.swift */; };
+		770C35EB590631A835F2983D /* WindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ACB9F1490D13AD899EB8C6D /* WindowManager.swift */; };
+		7E0277BA42876DF435001AA9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF04F234F25AD9ABCFE36A32 /* SettingsView.swift */; };
+		852723B5D894F98CFAD263BC /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8300B72E0A1314D124A7B7FC /* Message.swift */; };
+		8BEBE86A523CE727F3F4EF53 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E054ED4F3DFFCBB856F8CBF /* MenuBarView.swift */; };
+		9DE72186E90D82ACA91A95A8 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22BF8AF03D6D6355602EA1E /* AppTheme.swift */; };
+		A34338C93CE291E938F5105E /* MarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F9726C309F959EE2512443 /* MarkdownView.swift */; };
+		BD3471B0ACD330BCD550B163 /* SkinStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 518EC6AA07434EF603ABBD3C /* SkinStore.swift */; };
+		C017F0EB615DDD098E625C23 /* AppearanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB9645598CD731E74787B298 /* AppearanceView.swift */; };
+		C259D72BC865FF66C4EC9A20 /* MessageRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93618D55A252280CDBEEE28D /* MessageRow.swift */; };
+		C77373EC43C11580F79791E0 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA06781A42481E0A912E9163 /* RootView.swift */; };
+		D55E80A35C2C7AD0D69D54BB /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF96E65D6B5BF4111152A96D /* EmptyStateView.swift */; };
+		DA5F83A89CD822D2B22AF2FE /* GrokChatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC2A5C025892A7B629FC181 /* GrokChatApp.swift */; };
+		E4CDC177D6CF71CCD26DC998 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD4752014538C5E86D3CC682 /* SidebarView.swift */; };
+		E8279CFFEEE074CDB33ED9F7 /* CommandPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF85349AC9C3D83D1221DC77 /* CommandPalette.swift */; };
+		F5CAEA7ED0F0C005504CCDD5 /* AppBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2641ED29D02D013F4B5EDEE3 /* AppBackground.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		02C7F86E4170B77259868B3B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		071401EBA05D17C528DCE087 /* ConversationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationStore.swift; sourceTree = "<group>"; };
+		11E1B9234972C5C5FB89E680 /* GrokChat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GrokChat.entitlements; sourceTree = "<group>"; };
+		1CDB6E0F39D159D238B2281A /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		1FC2A5C025892A7B629FC181 /* GrokChatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokChatApp.swift; sourceTree = "<group>"; };
+		1FD40C16BAEBE520FFBE0821 /* GrokChat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GrokChat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2641ED29D02D013F4B5EDEE3 /* AppBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBackground.swift; sourceTree = "<group>"; };
+		3AAADD98D5C5E6637AA2BF0E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		518EC6AA07434EF603ABBD3C /* SkinStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkinStore.swift; sourceTree = "<group>"; };
+		5655EE605FF0E1A465901484 /* GrokAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrokAPIService.swift; sourceTree = "<group>"; };
+		60DBEA1BBE906F478419A58B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		6E054ED4F3DFFCBB856F8CBF /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		73C0F0E437E2D7C5F5B2DD67 /* Conversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversation.swift; sourceTree = "<group>"; };
+		8300B72E0A1314D124A7B7FC /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		93618D55A252280CDBEEE28D /* MessageRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageRow.swift; sourceTree = "<group>"; };
+		9ACB9F1490D13AD899EB8C6D /* WindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowManager.swift; sourceTree = "<group>"; };
+		9BACE54D94DCA1DD89206E2F /* InputBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputBar.swift; sourceTree = "<group>"; };
+		9EFE35199C3FFC4D1B23A4A6 /* VoiceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceManager.swift; sourceTree = "<group>"; };
+		A8F9726C309F959EE2512443 /* MarkdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownView.swift; sourceTree = "<group>"; };
+		AF85349AC9C3D83D1221DC77 /* CommandPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPalette.swift; sourceTree = "<group>"; };
+		B22BF8AF03D6D6355602EA1E /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		B4325A522328D01CB3B54848 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CA06781A42481E0A912E9163 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		CD4752014538C5E86D3CC682 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		DF04F234F25AD9ABCFE36A32 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DF96E65D6B5BF4111152A96D /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		EB9645598CD731E74787B298 /* AppearanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppearanceView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1CF65CD95C252DD37D766E6C /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B22BF8AF03D6D6355602EA1E /* AppTheme.swift */,
+				518EC6AA07434EF603ABBD3C /* SkinStore.swift */,
+				9EFE35199C3FFC4D1B23A4A6 /* VoiceManager.swift */,
+				9ACB9F1490D13AD899EB8C6D /* WindowManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		1EB3829022FE30734CC7B5F0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2641ED29D02D013F4B5EDEE3 /* AppBackground.swift */,
+				EB9645598CD731E74787B298 /* AppearanceView.swift */,
+				1CDB6E0F39D159D238B2281A /* ChatView.swift */,
+				AF85349AC9C3D83D1221DC77 /* CommandPalette.swift */,
+				DF96E65D6B5BF4111152A96D /* EmptyStateView.swift */,
+				9BACE54D94DCA1DD89206E2F /* InputBar.swift */,
+				A8F9726C309F959EE2512443 /* MarkdownView.swift */,
+				6E054ED4F3DFFCBB856F8CBF /* MenuBarView.swift */,
+				93618D55A252280CDBEEE28D /* MessageRow.swift */,
+				02C7F86E4170B77259868B3B /* OnboardingView.swift */,
+				CA06781A42481E0A912E9163 /* RootView.swift */,
+				DF04F234F25AD9ABCFE36A32 /* SettingsView.swift */,
+				CD4752014538C5E86D3CC682 /* SidebarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7D2B133B2BD2FB919E9581A6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1FD40C16BAEBE520FFBE0821 /* GrokChat.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		89072CB4DF73E505288E8B26 = {
+			isa = PBXGroup;
+			children = (
+				F4F1F4E106D84DB0B043B0AA /* GrokChat */,
+				7D2B133B2BD2FB919E9581A6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E09C7AB5DB93E11F8A877250 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				73C0F0E437E2D7C5F5B2DD67 /* Conversation.swift */,
+				071401EBA05D17C528DCE087 /* ConversationStore.swift */,
+				8300B72E0A1314D124A7B7FC /* Message.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E29E2A9D87006721E05E8813 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5655EE605FF0E1A465901484 /* GrokAPIService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F4F1F4E106D84DB0B043B0AA /* GrokChat */ = {
+			isa = PBXGroup;
+			children = (
+				60DBEA1BBE906F478419A58B /* AppDelegate.swift */,
+				B4325A522328D01CB3B54848 /* Assets.xcassets */,
+				11E1B9234972C5C5FB89E680 /* GrokChat.entitlements */,
+				1FC2A5C025892A7B629FC181 /* GrokChatApp.swift */,
+				3AAADD98D5C5E6637AA2BF0E /* Info.plist */,
+				E09C7AB5DB93E11F8A877250 /* Models */,
+				E29E2A9D87006721E05E8813 /* Services */,
+				1CF65CD95C252DD37D766E6C /* Utilities */,
+				1EB3829022FE30734CC7B5F0 /* Views */,
+			);
+			path = GrokChat;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A112D01A44604A51B517F58C /* GrokChat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4964329A1364F8D532B84B1 /* Build configuration list for PBXNativeTarget "GrokChat" */;
+			buildPhases = (
+				4ED1ECD7F040E0030AE261CF /* Sources */,
+				9232D241C7339A6ADB80C860 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GrokChat;
+			packageProductDependencies = (
+			);
+			productName = GrokChat;
+			productReference = 1FD40C16BAEBE520FFBE0821 /* GrokChat.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E1C53B941F681F75B9A1E23D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A112D01A44604A51B517F58C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BCDA96E100E6326EADA5CFCE /* Build configuration list for PBXProject "GrokChat" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 89072CB4DF73E505288E8B26;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A112D01A44604A51B517F58C /* GrokChat */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9232D241C7339A6ADB80C860 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44DEC947CF3737EA69DCC6F0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4ED1ECD7F040E0030AE261CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5CAEA7ED0F0C005504CCDD5 /* AppBackground.swift in Sources */,
+				60D87E865B1BAF436725A9F4 /* AppDelegate.swift in Sources */,
+				9DE72186E90D82ACA91A95A8 /* AppTheme.swift in Sources */,
+				C017F0EB615DDD098E625C23 /* AppearanceView.swift in Sources */,
+				3F19017DF5710B4250E7889C /* ChatView.swift in Sources */,
+				E8279CFFEEE074CDB33ED9F7 /* CommandPalette.swift in Sources */,
+				1E98E3A423AC54CC21D8FF3A /* Conversation.swift in Sources */,
+				5170318E71832E05AEB72356 /* ConversationStore.swift in Sources */,
+				D55E80A35C2C7AD0D69D54BB /* EmptyStateView.swift in Sources */,
+				1B10FCF2A5BD16EC0B1B39B1 /* GrokAPIService.swift in Sources */,
+				DA5F83A89CD822D2B22AF2FE /* GrokChatApp.swift in Sources */,
+				2D17E5ACF7BAC0052E88E319 /* InputBar.swift in Sources */,
+				A34338C93CE291E938F5105E /* MarkdownView.swift in Sources */,
+				8BEBE86A523CE727F3F4EF53 /* MenuBarView.swift in Sources */,
+				852723B5D894F98CFAD263BC /* Message.swift in Sources */,
+				C259D72BC865FF66C4EC9A20 /* MessageRow.swift in Sources */,
+				6B540A75DE7F887BE0FBCBFE /* OnboardingView.swift in Sources */,
+				C77373EC43C11580F79791E0 /* RootView.swift in Sources */,
+				7E0277BA42876DF435001AA9 /* SettingsView.swift in Sources */,
+				E4CDC177D6CF71CCD26DC998 /* SidebarView.swift in Sources */,
+				BD3471B0ACD330BCD550B163 /* SkinStore.swift in Sources */,
+				57E6BFA27EA6192F325E6B90 /* VoiceManager.swift in Sources */,
+				770C35EB590631A835F2983D /* WindowManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		114881168F3622F31AA4895A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GrokChat/GrokChat.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = GrokChat/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.grokchat.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2794C79E4F6656A0DA037DC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		6614611392DEA5F6E145A8E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GrokChat/GrokChat.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = GrokChat/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.grokchat.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DAD9A670CF6605511D9E237D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A4964329A1364F8D532B84B1 /* Build configuration list for PBXNativeTarget "GrokChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				114881168F3622F31AA4895A /* Debug */,
+				6614611392DEA5F6E145A8E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BCDA96E100E6326EADA5CFCE /* Build configuration list for PBXProject "GrokChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2794C79E4F6656A0DA037DC5 /* Debug */,
+				DAD9A670CF6605511D9E237D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E1C53B941F681F75B9A1E23D /* Project object */;
+}
